@@ -1,426 +1,145 @@
 {
-  "metaTitle": "Studio Noor | Interior design studio",
-  "metaDescription": "Studio Noor designs calm, liveable interiors for homes, cafes and workplaces. See the portfolio and book a consultation.",
+  "meta": {
+    "title": "Studio Noor | Interior design studio, Cairo",
+    "description": "Studio Noor is an interior design studio in Cairo. Apartments, townhouses and small hotels, finished room by room and made to be lived in."
+  },
   "brand": "Studio Noor",
-  "brandIcon": "palette",
+  "brandSub": "Interior design",
   "nav": {
-    "language": "Language",
+    "skip": "Skip to content",
     "menu": "Menu",
-    "cta": "Book a consultation",
-    "links": [
-      {
-        "id": "collection",
-        "label": "Portfolio"
-      },
-      {
-        "id": "benefits",
-        "label": "Why us"
-      },
-      {
-        "id": "how",
-        "label": "How it works"
-      },
-      {
-        "id": "people",
-        "label": "Designers"
-      },
-      {
-        "id": "pricing",
-        "label": "Services"
-      },
-      {
-        "id": "faq",
-        "label": "Questions"
-      }
-    ]
+    "close": "Close",
+    "language": "Language",
+    "work": "Work",
+    "services": "Services",
+    "studio": "Studio",
+    "contact": "Contact",
+    "cta": "Book a consultation"
   },
   "hero": {
-    "eyebrow": "Interior design studio, Cairo",
-    "title": "Rooms that feel",
-    "titleAccent": "like you, only calmer",
-    "sub": "We design homes, cafes and workplaces that are easy to live in, with honest materials, soft light and furniture that lasts.",
-    "cta": "Book a consultation",
-    "secondary": "See the portfolio",
-    "proof": "Every project starts with a visit to your room, not a catalogue.",
-    "alt": "Illustration of a calm living room with a sofa, lamps and framed art"
+    "kicker": "Cairo — interiors since 2014",
+    "title1": "Rooms that",
+    "title2": "are actually lived in.",
+    "lead": "We design apartments, townhouses and small hotels for people who cook, host and leave books on the floor. Warm materials, honest lighting, and a plan that survives a real Tuesday evening.",
+    "cta": "See the work",
+    "secondary": "Book a consultation",
+    "facts": [
+      { "v": "38", "l": "Homes completed" },
+      { "v": "11", "l": "Years in practice" },
+      { "v": "3—6", "l": "Projects at a time" }
+    ],
+    "cap": "Garden City apartment, living room. Completed 2025."
   },
-  "benefits": {
-    "eyebrow": "Why Studio Noor",
-    "title": "Design for real life, not for photos",
+  "services": {
+    "label": "What we do",
+    "title": "Five ways we get involved.",
+    "intro": "Some clients come with an empty flat and a year. Others come with a finished shell and three weeks before they move in. The scope changes; the way we work does not.",
     "items": [
-      {
-        "icon": "palette",
-        "title": "Rooms planned around you",
-        "body": "We start with how you live, cook, work and rest, then draw the room around that."
-      },
-      {
-        "icon": "shield",
-        "title": "Honest materials",
-        "body": "Wood, stone, linen and plaster that age well, chosen with you, never hidden in a quote."
-      },
-      {
-        "icon": "users",
-        "title": "One designer throughout",
-        "body": "The same designer visits, draws, orders and checks the finished room with you."
-      },
-      {
-        "icon": "calendar",
-        "title": "A clear schedule",
-        "body": "You get a written plan with dates for drawings, deliveries and installation."
-      }
+      { "n": "01", "title": "Full interior design", "body": "From the first measured survey to the last cushion. Layout, joinery drawings, materials, lighting plan, and a tender package three contractors can price." },
+      { "n": "02", "title": "Layout and space planning", "body": "For clients who keep their furniture but cannot make the flat work. Two or three plans, drawn to scale, with the trade-offs written down." },
+      { "n": "03", "title": "Kitchens and joinery", "body": "The part that gets used hardest. We detail every cabinet, drawer and appliance ourselves rather than handing it to a supplier's catalogue." },
+      { "n": "04", "title": "Lighting design", "body": "Layered lighting plans: what comes on for dinner, what stays on at midnight, and which switch is where when you walk in with your hands full." },
+      { "n": "05", "title": "Styling and handover", "body": "The last two weeks: art, textiles, plants, and the shelf heights that make a room look settled rather than staged." }
     ]
   },
-  "tagline": "A room should hold your day gently. Morning light on the table, a chair that fits your back, and nothing shouting for attention.",
-  "how": {
-    "eyebrow": "How it works",
-    "title": "From your room to a room you love",
+  "work": {
+    "label": "Selected work",
+    "title": "Four rooms worth showing.",
+    "note": "2021 — 2025",
+    "items": [
+      { "title": "Garden City Apartment", "place": "Cairo", "year": "2025", "type": "Full apartment", "blurb": "A 1950s flat opened up around one long wall of joinery. Oak, lime plaster, and a kitchen that faces the dining table instead of the corridor.", "img": "/photos/p1.jpg", "alt": "Warm living room with oak shelving and pale sofas" },
+      { "title": "Zamalek Townhouse", "place": "Cairo", "year": "2024", "type": "Whole house", "blurb": "Three floors, one palette. A house for a family of five where every room has somewhere to put a bag down.", "img": "/photos/p2.jpg", "alt": "Bright living room with grey sofas and tall windows" },
+      { "title": "Nile-view Penthouse", "place": "Cairo", "year": "2023", "type": "Full apartment", "blurb": "The view does the work, so the room stays quiet: low seating, one yellow chair, and a floor that reflects the afternoon.", "img": "/photos/p3.jpg", "alt": "Living room with yellow armchair and dark panelled wall" },
+      { "title": "Villa on the North Coast", "place": "Sahel", "year": "2021", "type": "Seasonal house", "blurb": "A summer house that has to survive salt, sand and eight guests. Rattan, washable linen, and a kitchen built around one big sink.", "img": "/photos/p5.jpg", "alt": "White kitchen with open shelves and copper pans" }
+    ]
+  },
+  "process": {
+    "label": "How it runs",
+    "title": "Three stages, and you always know which one you are in.",
     "steps": [
-      {
-        "title": "Visit and listen",
-        "body": "We visit your room, measure it, and talk about how you live and what you want to change."
-      },
-      {
-        "title": "Design and samples",
-        "body": "You receive drawings, a mood board and real material samples to touch before anything is ordered."
-      },
-      {
-        "title": "Make and install",
-        "body": "We order, follow the makers, and install the room with you, then adjust the small things together."
-      }
+      { "n": "01", "title": "Survey and brief", "body": "We measure everything, photograph every corner, and ask how you actually use the rooms. You get a written brief and a fixed design fee before we draw." },
+      { "n": "02", "title": "Design and detail", "body": "Layouts, then materials, then joinery and lighting drawings. Two rounds of revisions are included; most clients use one." },
+      { "n": "03", "title": "Site and handover", "body": "We coordinate the contractors, check the work weekly, and stay until the last handle is straight. Then we style it and hand you the keys." }
     ]
   },
-  "collection": {
-    "eyebrow": "Portfolio",
-    "title": "Rooms we have made",
-    "sub": "Sample projects. Figures shown are demo figures for this page.",
-    "searchLabel": "Search projects",
-    "searchPlaceholder": "Search by name or place",
-    "filterLabel": "Filter by type",
-    "allLabel": "All",
-    "emptyTitle": "No project matches this search",
-    "emptyBody": "Try a different word or clear the filters to see the whole portfolio.",
-    "clearFilters": "Clear filters",
-    "viewDetails": "View details",
-    "askAbout": "Ask about this project",
-    "sampleLabel": "Sample project",
-    "items": [
-      {
-        "id": "i1",
-        "category": "Home",
-        "icon": "house",
-        "title": "Apartment in Zamalek",
-        "location": "Zamalek, Cairo",
-        "meta1": "Living and dining",
-        "meta2": "Completed 2024",
-        "meta3": "96 m²",
-        "price": "Full apartment",
-        "tag": "Completed",
-        "desc": "A family apartment opened up with a long oak table, linen curtains and a reading corner by the window.",
-        "image": "https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg?cs=tinysrgb&dpr=1&w=500"
-      },
-      {
-        "id": "i2",
-        "category": "Cafe",
-        "icon": "chat",
-        "title": "Corner cafe, Maadi",
-        "location": "Maadi, Cairo",
-        "meta1": "Cafe interior",
-        "meta2": "Completed 2023",
-        "meta3": "74 m²",
-        "price": "Full cafe",
-        "tag": "Completed",
-        "desc": "A small cafe with a marble counter, warm timber and chairs that invite people to stay for a second coffee.",
-        "image": "https://images.pexels.com/photos/6315809/pexels-photo-6315809.jpeg?cs=tinysrgb&dpr=1&w=500"
-      },
-      {
-        "id": "i3",
-        "category": "Workplace",
-        "icon": "buildings",
-        "title": "Studio office, New Cairo",
-        "location": "New Cairo",
-        "meta1": "Office interior",
-        "meta2": "Completed 2024",
-        "meta3": "180 m²",
-        "price": "Full office",
-        "tag": "Completed",
-        "desc": "An office for a design team, with quiet rooms, a shared library and desks that face the garden.",
-        "image": "https://images.pexels.com/photos/31107300/pexels-photo-31107300/free-photo-of-contemporary-white-chairs-in-conference-setting.jpeg?cs=tinysrgb&dpr=1&w=500"
-      },
-      {
-        "id": "i4",
-        "category": "Home",
-        "icon": "house",
-        "title": "Bedroom suite, Sheikh Zayed",
-        "location": "Sheikh Zayed City",
-        "meta1": "Bedroom and bath",
-        "meta2": "Completed 2023",
-        "meta3": "42 m²",
-        "price": "One suite",
-        "tag": "Completed",
-        "desc": "A calm bedroom in plaster and oak, with a dressing wall and a bath lit by one high window.",
-        "image": "https://images.pexels.com/photos/28853343/pexels-photo-28853343/free-photo-of-modern-minimalist-bedroom-design-with-tv.jpeg?cs=tinysrgb&dpr=1&w=500"
-      },
-      {
-        "id": "i5",
-        "category": "Cafe",
-        "icon": "chat",
-        "title": "Bakery and tea room",
-        "location": "Downtown Cairo",
-        "meta1": "Cafe interior",
-        "meta2": "In progress",
-        "meta3": "110 m²",
-        "price": "Full cafe",
-        "tag": "In progress",
-        "desc": "A bakery where the oven is the centre of the room, with tiled counters and a tea room at the back.",
-        "image": "https://images.pexels.com/photos/1668860/pexels-photo-1668860.jpeg?cs=tinysrgb&dpr=1&w=500"
-      },
-      {
-        "id": "i6",
-        "category": "Home",
-        "icon": "house",
-        "title": "Family villa interior",
-        "location": "Katameya Heights",
-        "meta1": "Whole villa",
-        "meta2": "Completed 2022",
-        "meta3": "310 m²",
-        "price": "Full villa",
-        "tag": "Completed",
-        "desc": "A villa interior in stone and linen, with a double height living room and a kitchen made for big family meals.",
-        "image": "https://images.pexels.com/photos/33685860/pexels-photo-33685860/free-photo-of-modern-luxury-interior-with-marble-accents.jpeg?cs=tinysrgb&dpr=1&w=500"
-      }
-    ]
+  "studio": {
+    "label": "The studio",
+    "title": "Six people and a very full sample shelf.",
+    "body1": "Studio Noor began in 2014 with one flat in Heliopolis and a borrowed drafting table. We now work from a studio in Zamalek with six people, and we still take three to six projects a year so nobody's project waits in a queue.",
+    "body2": "We buy from Egyptian workshops where we can: the oak joinery, the plaster, the brass. It is slower, and it is the reason the rooms still look right after five years.",
+    "cap": "The studio, Zamalek.",
+    "img": "/photos/studio.jpg"
   },
-  "people": {
-    "eyebrow": "Designers",
-    "title": "The people who draw your rooms",
-    "sub": "Designers and a project manager, working on a few homes at a time.",
-    "items": [
-      {
-        "icon": "palette",
-        "name": "Noor El Din",
-        "role": "Founder and lead designer",
-        "body": "Noor founded the studio and leads home interiors, with a love of timber, linen and quiet colour."
-      },
-      {
-        "icon": "users",
-        "name": "Yasmin Gaber",
-        "role": "Designer, cafes and workplaces",
-        "body": "Yasmin designs cafes and offices that work hard all day and still feel warm at closing time."
-      },
-      {
-        "icon": "compass",
-        "name": "Farida Mansour",
-        "role": "Designer, homes",
-        "body": "Farida plans kitchens and bedrooms, where small measurements decide daily comfort."
-      },
-      {
-        "icon": "calendar",
-        "name": "Omar Aziz",
-        "role": "Project manager",
-        "body": "Omar keeps makers, deliveries and installation on schedule, and answers your questions daily."
-      }
+  "team": {
+    "label": "People",
+    "title": "Who you will be talking to.",
+    "people": [
+      { "name": "Noor Haddad", "role": "Founder", "bio": "Trained as an architect, turned to interiors after renovating her grandmother's flat. Draws every kitchen herself.", "img": "/photos/t1.jpg" },
+      { "name": "Salma Farid", "role": "Design lead", "bio": "Runs projects from survey to handover. Knows the difference between a room that photographs well and one that works.", "img": "/photos/t2.jpg" },
+      { "name": "Youssef Adel", "role": "Site and joinery", "bio": "Spends his week between workshops and sites. If a door does not close properly, he has already been told.", "img": "/photos/t3.jpg" }
     ]
   },
   "proof": {
-    "eyebrow": "What clients say",
-    "title": "Homes and rooms people love living in",
-    "sampleLabel": "Sample testimonial",
-    "items": [
-      {
-        "quote": "Our living room finally fits our evenings. The children read there, we eat there, and nothing feels in the way.",
-        "name": "Reem and Tarek Salah",
-        "role": "Clients, Zamalek apartment"
-      },
-      {
-        "quote": "Customers stay longer. The chairs, the light, the counter, everything was thought through for a cafe.",
-        "name": "Laila Hossam",
-        "role": "Owner, corner cafe in Maadi"
-      },
-      {
-        "quote": "The samples came to our home first. We touched every material before a single thing was ordered.",
-        "name": "Hana Mostafa",
-        "role": "Client, bedroom suite"
-      }
-    ]
+    "label": "Client",
+    "quote": "We asked for a flat that could hold twelve people for dinner without moving furniture. They gave us exactly that, and somehow it still feels calm on a normal night.",
+    "name": "Mariam and Ali",
+    "role": "Garden City Apartment"
   },
-  "pricing": {
-    "eyebrow": "Services",
-    "title": "How design fees are arranged",
-    "sub": "Fees depend on the size of the room and the scope you choose. They are agreed in writing before design starts.",
-    "note": "All figures are confirmed in writing before work starts. A first consultation is free.",
-    "plans": [
-      {
-        "name": "One room",
-        "price": "{{room fee}}",
-        "per": "Per room, fixed",
-        "cta": "Discuss one room",
-        "featured": false,
-        "features": [
-          "Visit, measure and a written brief",
-          "Drawings and a mood board",
-          "Material samples to touch at home"
-        ]
-      },
-      {
-        "name": "A whole home",
-        "price": "{{home fee}}",
-        "per": "Per home, staged",
-        "cta": "Discuss a whole home",
-        "featured": true,
-        "features": [
-          "Every room designed together",
-          "Furniture and lighting plans",
-          "Orders followed through to delivery"
-        ]
-      },
-      {
-        "name": "Home and install",
-        "price": "{{full fee}}",
-        "per": "Per home, staged",
-        "cta": "Discuss home and install",
-        "featured": false,
-        "features": [
-          "Everything in a whole home",
-          "Installation managed on site",
-          "A final walkthrough and small fixes"
-        ]
-      }
-    ]
-  },
-  "faq": {
-    "eyebrow": "Questions",
-    "title": "Questions clients ask before we start",
-    "items": [
-      {
-        "q": "How long does one room take?",
-        "a": "A single room usually takes four to six weeks from visit to installation, depending on furniture lead times."
-      },
-      {
-        "q": "Do you work with furniture we already own?",
-        "a": "Yes. We keep the pieces you love and plan the room around them, then add only what is missing."
-      },
-      {
-        "q": "Can I see materials before ordering?",
-        "a": "Yes. Samples come to your home, and nothing is ordered until you have touched and approved them."
-      },
-      {
-        "q": "Do you handle the builders and makers?",
-        "a": "Yes. We coordinate the makers and the installation, and we check the finished work with you."
-      },
-      {
-        "q": "What does a consultation cost?",
-        "a": "The first consultation is free. Design fees are agreed in writing after we have seen the room."
-      },
-      {
-        "q": "Do you design cafes and offices too?",
-        "a": "Yes. We design cafes, restaurants and workplaces, with layouts planned around staff and customers."
-      }
-    ]
-  },
-  "form": {
-    "eyebrow": "Book a consultation",
-    "title": "Tell us about your room",
-    "sub": "A short note is enough. We will reply within two working days and arrange a visit to your room.",
-    "name": "Full name",
-    "namePh": "Your full name",
+  "contact": {
+    "label": "Contact",
+    "title": "Tell us about the space.",
+    "body": "Send the area, the number of rooms, and roughly when you would like to be living in it. We reply within two working days and will say honestly if the timeline is impossible.",
+    "name": "Your name",
     "email": "Email",
-    "emailPh": "name@example.com",
-    "phone": "Phone",
-    "phonePh": "+20 100 000 0000",
-    "type": "Project type",
-    "typePlaceholder": "Choose one",
-    "typeOptions": [
-      "One room",
-      "A whole home",
-      "A cafe or restaurant",
-      "An office"
-    ],
-    "message": "Tell us about the room",
-    "messagePh": "Place, size, what you want to change",
-    "submit": "Send my consultation request",
-    "successTitle": "Request received",
-    "successBody": "Thank you. We will reply within two working days.",
-    "sendAnother": "Send another request",
-    "errors": {
-      "required": "This field is required",
-      "email": "Enter an email address in the format name@example.com",
-      "phone": "Enter a phone number with at least 7 digits"
-    },
-    "savedNote": "Requests saved in this browser: {{count}}"
-  },
-  "finalCta": {
-    "title": "Your room is waiting to feel right",
-    "sub": "Book a free consultation, and we will visit your room and show you what it could become.",
-    "cta": "Book a consultation"
+    "scope": "What you need",
+    "scopes": ["Full interior design", "Layout only", "Kitchen or joinery", "Styling", "Something else"],
+    "message": "About the space",
+    "placeholder": "Where it is, how big, what is already there, and when you would like to start.",
+    "submit": "Send enquiry",
+    "note": "No newsletter. We answer ourselves.",
+    "successTitle": "Thank you, that arrived.",
+    "successBody": "Noor or Salma will reply within two working days.",
+    "again": "Send another",
+    "info": [
+      { "k": "Studio", "v": "9 Sharia Brazil, Zamalek, Cairo" },
+      { "k": "Email", "v": "hello@studionoor.eg" },
+      { "k": "Telephone", "v": "+20 2 2736 8890" },
+      { "k": "Hours", "v": "Sunday — Thursday, 10:00 — 18:00" }
+    ]
   },
   "footer": {
-    "about": "Studio Noor is a Cairo interior design studio for homes, cafes and workplaces.",
-    "columns": [
-      {
-        "title": "Explore",
-        "links": [
-          {
-            "label": "Portfolio",
-            "href": "collection"
-          },
-          {
-            "label": "Why us",
-            "href": "benefits"
-          },
-          {
-            "label": "How it works",
-            "href": "how"
-          },
-          {
-            "label": "Questions",
-            "href": "faq"
-          }
-        ]
-      },
-      {
-        "title": "Studio",
-        "links": [
-          {
-            "label": "Designers",
-            "href": "people"
-          },
-          {
-            "label": "Services",
-            "href": "pricing"
-          },
-          {
-            "label": "Contact",
-            "href": "contact"
-          },
-          {
-            "label": "Book a consultation",
-            "href": "contact"
-          }
-        ]
-      }
-    ],
-    "legalTitle": "Legal",
-    "privacy": "Privacy policy",
-    "terms": "Terms of service",
-    "privacyTitle": "Privacy policy",
-    "privacyBody": "We use the details you share only to answer your request. We do not sell your details. You can ask us to delete them at any time.",
-    "termsTitle": "Terms of service",
-    "termsBody": "Projects on this page are samples for demonstration. Fees and timelines are confirmed in writing before any work starts.",
+    "tag": "Interior design for homes that get used. Cairo, since 2014.",
+    "nav": "Sections",
+    "contact": "Studio",
+    "legal": "Legal",
+    "privacy": "Privacy",
+    "terms": "Terms",
     "rights": "© 2026 Studio Noor. All rights reserved.",
-    "backTop": "Back to top"
+    "note": "A demonstration site. Studio Noor is not a real practice; the projects, people and numbers are invented, and the photographs are stock."
   },
   "cookie": {
-    "text": "We use a small cookie to remember your language choice and your saved requests.",
-    "accept": "Accept",
-    "decline": "Decline"
+    "text": "This site keeps one preference on your device: the language you chose. Nothing else, and nothing shared.",
+    "accept": "Got it",
+    "more": "Privacy"
   },
-  "notFound": {
-    "title": "This page does not exist",
-    "body": "The link you followed may be out of date. Go back to the home page and start again.",
-    "back": "Back to home"
-  },
-  "misc": {
-    "skip": "Skip to content",
-    "close": "Close"
+  "legal": {
+    "close": "Close",
+    "privacy": {
+      "title": "Privacy",
+      "body": [
+        "This is a demonstration website. The enquiry form does not send anything anywhere: it checks your input in the browser and shows a confirmation.",
+        "Two values sit in your browser's local storage: the language you selected, and whether you dismissed the notice at the bottom of the page. They never leave your device.",
+        "No analytics, advertising or third-party tracking scripts are loaded. The only external request is to Google Fonts for the typefaces.",
+        "If this were a real studio, enquiries would be kept for as long as the project conversation lasted and deleted on request."
+      ]
+    },
+    "terms": {
+      "title": "Terms",
+      "body": [
+        "The projects, people, prices and statistics on this site are invented for demonstration. Nothing here is an offer, a quotation or professional advice.",
+        "Photographs are licensed stock images and do not show the projects described.",
+        "The text, layout and code may be reused for demonstration. The Studio Noor name is fictional."
+      ]
+    }
   }
 }
